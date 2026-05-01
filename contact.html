@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit — Cuts by Tony · Fade Central, 1937 Linwood OKC</title>
+  <meta name="description" content="Find Tony Anchondo at Fade Central — 1937 Linwood, Oklahoma City. Hours, directions, and contact info." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-8 py-4">
+  <a href="index.html" class="font-display font-black text-xl tracking-tight no-underline text-paper">
+    CUTS<span class="text-blood-glow"> · </span>BY TONY
+  </a>
+  <nav class="hidden md:flex gap-7">
+    <a href="index.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Home</a>
+    <a href="services.html" data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Services</a>
+    <a href="gallery.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Gallery</a>
+    <a href="about.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">The Barber</a>
+    <a href="contact.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Visit</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="book.html" class="btn-small">Book Now</a>
+    <button data-nav-toggle aria-expanded="false" aria-label="Toggle navigation" class="md:hidden nav-toggle"><span class="bars"></span></button>
+  </div>
+</header>
+
+<div data-mobile-nav class="mobile-nav md:hidden">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">The Barber</a>
+  <a href="book.html">Book</a>
+  <a href="contact.html">Visit</a>
+</div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="px-8 md:px-12 pt-32 pb-16 border-b border-line">
+  <div class="eyebrow mb-6 fade-up">Visit the Shop</div>
+  <h1 class="font-display font-black tracking-tight leading-[0.92] max-w-5xl fade-up delay-1"
+      style="font-size: clamp(56px, 9vw, 132px);">
+    Find <span class="italic font-normal text-blood-glow">us.</span>
+  </h1>
+</section>
+
+<!-- ===== INFO + MAP ===== -->
+<section class="px-8 md:px-12 py-20">
+  <div class="grid md:grid-cols-2 gap-16 max-w-6xl mx-auto items-start">
+
+    <!-- Info column -->
+    <div>
+      <div class="mb-10">
+        <div class="font-mono text-[10px] tracking-[0.25em] uppercase text-blood-glow mb-3">The Shop</div>
+        <div class="font-display text-2xl text-paper leading-snug">
+          Fade Central<br/>
+          <span class="text-cream text-xl">1937 Linwood<br/>Oklahoma City, OK 73149</span>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Fade+Central+1937+Linwood+Oklahoma+City+OK+73149"
+           target="_blank" rel="noopener"
+           class="btn-ghost mt-5 inline-block">Get directions →</a>
+      </div>
+
+      <div class="mb-10">
+        <div class="font-mono text-[10px] tracking-[0.25em] uppercase text-blood-glow mb-3">Booking</div>
+        <div class="font-display text-2xl text-paper leading-snug">
+          <a href="book.html" class="text-paper no-underline border-b border-line hover:text-blood-glow hover:border-blood-glow">
+            Book online →
+          </a>
+        </div>
+        <p class="text-sm text-cream mt-3">Walk-ins welcome by availability.</p>
+      </div>
+
+      <div class="mb-10">
+        <div class="font-mono text-[10px] tracking-[0.25em] uppercase text-blood-glow mb-3">Hours</div>
+        <div class="mt-3">
+          <div class="hours-row"><span>Monday</span><span>9:00 AM — 7:00 PM</span></div>
+          <div class="hours-row"><span>Tuesday</span><span>9:00 AM — 7:00 PM</span></div>
+          <div class="hours-row"><span>Wednesday</span><span>9:00 AM — 7:00 PM</span></div>
+          <div class="hours-row"><span>Thursday</span><span>9:00 AM — 7:00 PM</span></div>
+          <div class="hours-row"><span>Friday</span><span>9:00 AM — 8:00 PM</span></div>
+          <div class="hours-row"><span>Saturday</span><span>9:00 AM — 6:00 PM</span></div>
+          <div class="hours-row"><span>Sunday</span><span class="closed">Closed</span></div>
+        </div>
+        <p class="text-xs text-muted mt-4 italic">Holiday hours may vary — check Instagram for updates.</p>
+      </div>
+
+      <div>
+        <div class="font-mono text-[10px] tracking-[0.25em] uppercase text-blood-glow mb-3">Follow Tony</div>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+           class="font-display text-2xl text-paper no-underline border-b border-line hover:text-blood-glow hover:border-blood-glow">
+          @tonyanchondo →
+        </a>
+      </div>
+    </div>
+
+    <!-- Map column -->
+    <div class="aspect-[4/5] border border-line overflow-hidden bg-gradient-to-br from-[#1a1612] to-ink relative">
+      <iframe
+        title="Map to Fade Central"
+        src="https://www.google.com/maps?q=1937+Linwood+Oklahoma+City+OK&output=embed"
+        class="w-full h-full"
+        style="border:0; filter: invert(0.92) hue-rotate(180deg) saturate(0.5);"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CTA STRIP ===== -->
+<section class="border-t border-line px-8 md:px-12 py-24 text-center bg-gradient-to-b from-ink to-black">
+  <div class="eyebrow center mb-4">Stop in</div>
+  <h2 class="font-display font-black tracking-tight leading-[0.95] mb-10 max-w-3xl mx-auto"
+      style="font-size: clamp(40px, 6vw, 80px);">
+    Or save your spot <span class="italic font-normal text-cream">first.</span>
+  </h2>
+  <a href="book.html" class="btn-primary"><span>Book online →</span></a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="book.html" class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
+<script src="js/main.js"></script>
+</body>
+</html>

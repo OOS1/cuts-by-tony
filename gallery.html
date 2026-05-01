@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Cuts by Tony · Tony Anchondo OKC</title>
+  <meta name="description" content="See the work. Fresh fades, beard sculpting, and custom designs by Tony Anchondo at Fade Central in Oklahoma City." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-8 py-4">
+  <a href="index.html" class="font-display font-black text-xl tracking-tight no-underline text-paper">
+    CUTS<span class="text-blood-glow"> · </span>BY TONY
+  </a>
+  <nav class="hidden md:flex gap-7">
+    <a href="index.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Home</a>
+    <a href="services.html" data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Services</a>
+    <a href="gallery.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Gallery</a>
+    <a href="about.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">The Barber</a>
+    <a href="contact.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Visit</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="book.html" class="btn-small">Book Now</a>
+    <button data-nav-toggle aria-expanded="false" aria-label="Toggle navigation" class="md:hidden nav-toggle"><span class="bars"></span></button>
+  </div>
+</header>
+
+<div data-mobile-nav class="mobile-nav md:hidden">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">The Barber</a>
+  <a href="book.html">Book</a>
+  <a href="contact.html">Visit</a>
+</div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="px-6 md:px-12 pt-28 md:pt-32 pb-10 md:pb-14 border-b border-line">
+  <div class="eyebrow mb-6 fade-up">The Work</div>
+  <h1 class="font-display font-black tracking-tight leading-[0.92] max-w-5xl fade-up delay-1"
+      style="font-size: clamp(40px, 9vw, 132px);">
+    The <span class="italic font-normal text-blood-glow">portfolio.</span>
+  </h1>
+  <p class="text-base md:text-lg text-cream max-w-xl mt-6 md:mt-8 fade-up delay-2">
+    Every cut tells a story. Browse the work — fades, beards, custom designs — and pick what catches your eye.
+  </p>
+</section>
+
+<!-- ===== FILTER CHIPS ===== -->
+<section class="px-6 md:px-12 pt-8 md:pt-12 pb-2">
+  <div class="max-w-6xl mx-auto flex flex-wrap items-center gap-2 md:gap-3">
+    <button class="filter-chip is-active" data-filter="all">All</button>
+    <button class="filter-chip" data-filter="fades">Fades</button>
+    <button class="filter-chip" data-filter="beards">Beards</button>
+    <button class="filter-chip" data-filter="designs">Designs</button>
+    <span class="ml-auto font-mono text-[10px] tracking-[0.25em] uppercase text-muted hidden md:inline" data-count>12 cuts</span>
+  </div>
+</section>
+
+<!-- ===== PHOTO GRID ===== -->
+<section class="px-6 md:px-12 pt-6 pb-16 md:pb-24">
+  <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-3" data-gallery>
+
+    <button class="gallery-tile" data-cat="fades"
+            data-full="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Fresh fade haircut">
+      <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Fresh fade haircut" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="beards"
+            data-full="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Beard scissor work">
+      <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Beard scissor work" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="designs"
+            data-full="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Cut and design">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Cut and design" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="fades"
+            data-full="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Skin fade in progress">
+      <img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Skin fade in progress" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="beards"
+            data-full="https://images.unsplash.com/photo-1629189784191-9afdcbcb0398?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Black beard portrait">
+      <img src="https://images.unsplash.com/photo-1629189784191-9afdcbcb0398?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Black beard portrait" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="fades"
+            data-full="https://images.unsplash.com/photo-1605497788044-5a32c7078486?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Clean cut after fade">
+      <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Clean cut after fade" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="designs"
+            data-full="https://images.unsplash.com/photo-1635273051839-003bf06a8751?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Detailed cutting work">
+      <img src="https://images.unsplash.com/photo-1635273051839-003bf06a8751?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Detailed cutting work" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="beards"
+            data-full="https://images.unsplash.com/photo-1532710093739-9470acff878f?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Beard shave grayscale">
+      <img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Beard shave grayscale" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="fades"
+            data-full="https://images.unsplash.com/photo-1568339434343-2a640a1a9946?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Fade haircut close-up">
+      <img src="https://images.unsplash.com/photo-1568339434343-2a640a1a9946?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Fade haircut close-up" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="beards"
+            data-full="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Clipper line up">
+      <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Clipper line up" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="designs"
+            data-full="https://images.unsplash.com/photo-1593702295094-aea22597af65?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Custom design cut">
+      <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Custom design cut" loading="lazy" />
+    </button>
+
+    <button class="gallery-tile" data-cat="fades"
+            data-full="https://images.unsplash.com/photo-1657105052497-f996284ffff8?fm=jpg&q=85&w=1600&auto=format&fit=crop"
+            data-alt="Clipper precision work">
+      <img src="https://images.unsplash.com/photo-1657105052497-f996284ffff8?fm=jpg&q=70&w=600&auto=format&fit=crop"
+           alt="Clipper precision work" loading="lazy" />
+    </button>
+
+  </div>
+
+  <p data-empty class="hidden text-center font-mono text-xs tracking-[0.2em] uppercase text-muted py-16">
+    No cuts in this category yet — check back soon.
+  </p>
+</section>
+
+<!-- ===== CTA STRIP ===== -->
+<section class="border-t border-line px-6 md:px-12 py-16 md:py-24 text-center bg-gradient-to-b from-ink to-black">
+  <div class="eyebrow center mb-4">Like what you see?</div>
+  <h2 class="font-display font-black tracking-tight leading-[0.95] mb-8 md:mb-10 max-w-3xl mx-auto"
+      style="font-size: clamp(32px, 6vw, 80px);">
+    Get in the <span class="italic font-normal text-cream">chair.</span>
+  </h2>
+  <a href="book.html" class="btn-primary"><span>Book your appointment →</span></a>
+</section>
+
+<!-- ===== LIGHTBOX (hidden until tile clicked) ===== -->
+<div data-lightbox class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+  <button data-lightbox-close class="lightbox-close" aria-label="Close">×</button>
+  <button data-lightbox-prev class="lightbox-nav lightbox-prev" aria-label="Previous">‹</button>
+  <button data-lightbox-next class="lightbox-nav lightbox-next" aria-label="Next">›</button>
+  <img data-lightbox-img class="lightbox-img" alt="" />
+  <div data-lightbox-counter class="lightbox-counter"></div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="book.html" class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>

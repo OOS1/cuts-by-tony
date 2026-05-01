@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Barber — Tony Anchondo · Cuts by Tony OKC</title>
+  <meta name="description" content="Meet Tony Anchondo. Master barber cutting at Fade Central in Oklahoma City — known for precision skin fades, beard work, and custom designs." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-8 py-4">
+  <a href="index.html" class="font-display font-black text-xl tracking-tight no-underline text-paper">
+    CUTS<span class="text-blood-glow"> · </span>BY TONY
+  </a>
+  <nav class="hidden md:flex gap-7">
+    <a href="index.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Home</a>
+    <a href="services.html" data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Services</a>
+    <a href="gallery.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Gallery</a>
+    <a href="about.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">The Barber</a>
+    <a href="contact.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Visit</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="book.html" class="btn-small">Book Now</a>
+    <button data-nav-toggle aria-expanded="false" aria-label="Toggle navigation" class="md:hidden nav-toggle"><span class="bars"></span></button>
+  </div>
+</header>
+
+<div data-mobile-nav class="mobile-nav md:hidden">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">The Barber</a>
+  <a href="book.html">Book</a>
+  <a href="contact.html">Visit</a>
+</div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="px-8 md:px-12 pt-32 pb-16 border-b border-line relative overflow-hidden">
+  <div class="hero-glow"></div>
+  <div class="relative z-10">
+    <div class="eyebrow mb-6 fade-up">The Barber</div>
+    <h1 class="font-display font-black tracking-tight leading-[0.92] max-w-5xl fade-up delay-1"
+        style="font-size: clamp(56px, 9vw, 132px);">
+      Tony <span class="italic font-normal text-blood-glow">Anchondo.</span>
+    </h1>
+  </div>
+</section>
+
+<!-- ===== STORY ===== -->
+<section class="px-8 md:px-12 py-24">
+  <div class="grid md:grid-cols-[1fr_1fr] gap-16 max-w-6xl mx-auto items-start">
+    <div>
+      <div class="barber-card">
+        <div class="font-mono text-[10px] tracking-[0.3em] uppercase text-blood mb-6">Master Barber</div>
+        <h3 class="font-display font-black leading-[0.95] tracking-tight mb-4" style="font-size: 64px;">Tony A.</h3>
+        <p class="font-display italic text-xl mb-8 text-[#4a4035]">Currently @ Fade Central · OKC</p>
+        <ul class="border-t border-black/15 list-none p-0 m-0">
+          <li class="flex justify-between py-3.5 border-b border-black/15 font-mono text-xs tracking-wider uppercase">
+            <span>Specialty</span><span class="text-blood">Skin Fades</span>
+          </li>
+          <li class="flex justify-between py-3.5 border-b border-black/15 font-mono text-xs tracking-wider uppercase">
+            <span>Style</span><span class="text-blood">Modern Classic</span>
+          </li>
+          <li class="flex justify-between py-3.5 border-b border-black/15 font-mono text-xs tracking-wider uppercase">
+            <span>Booking</span><span class="text-blood">Online</span>
+          </li>
+          <li class="flex justify-between py-3.5 border-b border-black/15 font-mono text-xs tracking-wider uppercase">
+            <span>Walk-Ins</span><span class="text-blood">By Availability</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <p class="text-lg text-cream mb-6 leading-relaxed">
+        Tony's been holding clippers since before he could legally drive. What started as
+        cutting friends' hair turned into a craft, then a calling, then a steady book of
+        clients who don't go anywhere else.
+      </p>
+
+      <p class="text-base text-cream mb-6 leading-relaxed">
+        You'll find him at <strong class="text-paper">Fade Central</strong>, 1937 Linwood
+        in Oklahoma City — his home shop, where the chair stays warm and the regulars keep
+        coming back. The work speaks for itself: sharp skin fades, beards lined with
+        surgical precision, custom designs that get screenshotted and shared.
+      </p>
+
+      <p class="text-base text-cream mb-6 leading-relaxed">
+        But the cuts are only half of it.
+      </p>
+
+      <blockquote class="font-display italic text-2xl md:text-3xl leading-snug
+                         text-paper border-l-2 border-blood-glow pl-6 my-10">
+        "A haircut isn't just a haircut. It's forty-five minutes where you should feel like
+        somebody. That's the whole job."
+      </blockquote>
+
+      <p class="text-base text-cream mb-6 leading-relaxed">
+        Whether it's your first time in his chair or your fortieth, the standard's the same:
+        listen, consult, execute. No assembly line. No "good enough." No upselling
+        services you didn't ask for.
+      </p>
+
+      <p class="text-base text-cream leading-relaxed">
+        Just a clean cut, on time, every time.
+      </p>
+
+      <div class="mt-10 flex gap-4 flex-wrap">
+        <a href="book.html" class="btn-primary"><span>Book with Tony →</span></a>
+        <a href="services.html" class="btn-ghost">See services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA STRIP ===== -->
+<section class="border-t border-line px-8 md:px-12 py-24 text-center bg-gradient-to-b from-ink to-black">
+  <div class="eyebrow center mb-4">Get in the chair</div>
+  <h2 class="font-display font-black tracking-tight leading-[0.95] mb-10 max-w-3xl mx-auto"
+      style="font-size: clamp(40px, 6vw, 80px);">
+    See it for <span class="italic font-normal text-cream">yourself.</span>
+  </h2>
+  <a href="book.html" class="btn-primary"><span>Book your appointment →</span></a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="book.html" class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
+<script src="js/main.js"></script>
+</body>
+</html>

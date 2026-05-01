@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book — Cuts by Tony · Tony Anchondo OKC</title>
+  <meta name="description" content="Book your appointment online with Tony Anchondo, cutting at Fade Central in Oklahoma City." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-8 py-4">
+  <a href="index.html" class="font-display font-black text-xl tracking-tight no-underline text-paper">
+    CUTS<span class="text-blood-glow"> · </span>BY TONY
+  </a>
+  <nav class="hidden md:flex gap-7">
+    <a href="index.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Home</a>
+    <a href="services.html" data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Services</a>
+    <a href="gallery.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Gallery</a>
+    <a href="about.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">The Barber</a>
+    <a href="contact.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Visit</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="book.html" class="btn-small">Book Now</a>
+    <button data-nav-toggle aria-expanded="false" aria-label="Toggle navigation" class="md:hidden nav-toggle"><span class="bars"></span></button>
+  </div>
+</header>
+
+<div data-mobile-nav class="mobile-nav md:hidden">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">The Barber</a>
+  <a href="book.html">Book</a>
+  <a href="contact.html">Visit</a>
+</div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="px-8 md:px-12 pt-32 pb-12 border-b border-line text-center relative overflow-hidden">
+  <div class="hero-glow"></div>
+  <div class="relative z-10">
+    <div class="eyebrow center mb-6 fade-up">Reserve Your Chair</div>
+    <h1 class="font-display font-black tracking-tight leading-[0.92] max-w-4xl mx-auto fade-up delay-1"
+        style="font-size: clamp(48px, 8vw, 112px);">
+      Book a <span class="italic font-normal text-blood-glow">cut.</span>
+    </h1>
+    <p class="text-base md:text-lg text-cream max-w-xl mx-auto mt-6 fade-up delay-2">
+      Pick a service below. You'll be sent to the secure booking page to choose your
+      time — confirmation by text, reminder before your appointment.
+    </p>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIAL ABOVE CTA (closes hesitation) ===== -->
+<section class="px-6 md:px-12 pt-12 md:pt-16 pb-4">
+  <div class="testimonial">
+    <blockquote>
+      "Booked online in 30 seconds, walked in to my time slot, walked out feeling fresh.
+      Tony's the real deal — won't trust anybody else with my hair."
+    </blockquote>
+    <cite>Devon J. · Regular client</cite>
+  </div>
+</section>
+
+<!-- ===== BIG PRIMARY CTA ===== -->
+<section class="px-8 md:px-12 pt-12 pb-8 text-center">
+  <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+     target="_blank" rel="noopener"
+     class="btn-primary"
+     style="padding: 22px 44px; font-size: 14px;">
+    <span>Book any service →</span>
+  </a>
+  <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-muted mt-5">
+    Opens secure booking on Squire
+  </p>
+</section>
+
+<!-- ===== "OR PICK A SERVICE" DIVIDER ===== -->
+<section class="px-8 md:px-12 pb-12">
+  <div class="flex items-center gap-6 max-w-xs mx-auto">
+    <div class="h-px bg-[rgba(244,237,224,0.12)] flex-1"></div>
+    <div class="font-mono text-[10px] tracking-[0.3em] uppercase text-muted whitespace-nowrap">or pick a service</div>
+    <div class="h-px bg-[rgba(244,237,224,0.12)] flex-1"></div>
+  </div>
+</section>
+
+<!-- ===== SERVICE QUICK-BOOK GRID ===== -->
+<section class="px-8 md:px-12 pb-20">
+  <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-px bg-[rgba(244,237,224,0.12)] border border-line">
+
+    <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+       target="_blank" rel="noopener"
+       class="bg-ink p-8 md:p-10 no-underline text-paper hover:bg-[rgba(139,30,30,0.08)] transition-colors group">
+      <div class="flex justify-between items-start mb-5">
+        <div class="font-mono text-[11px] tracking-[0.2em] text-muted">01 · 45 min</div>
+        <div class="font-display italic font-bold text-blood-glow leading-none" style="font-size: 32px;">$30</div>
+      </div>
+      <h3 class="font-display font-bold text-3xl leading-tight mb-3">Hair Cut</h3>
+      <p class="text-sm text-cream mb-6">The classic. Clean fade, tight blend, finished how you like it.</p>
+      <div class="font-mono text-xs tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-4 transition-all">
+        Book this <span>→</span>
+      </div>
+    </a>
+
+    <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+       target="_blank" rel="noopener"
+       class="bg-ink p-8 md:p-10 no-underline text-paper hover:bg-[rgba(139,30,30,0.08)] transition-colors group">
+      <div class="flex justify-between items-start mb-5">
+        <div class="font-mono text-[11px] tracking-[0.2em] text-muted">02 · 1 hr</div>
+        <div class="font-display italic font-bold text-blood-glow leading-none" style="font-size: 32px;">$40</div>
+      </div>
+      <h3 class="font-display font-bold text-3xl leading-tight mb-3">Cut + Beard</h3>
+      <p class="text-sm text-cream mb-6">Full reset. Fresh fade plus a sculpted beard, lined and detailed.</p>
+      <div class="font-mono text-xs tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-4 transition-all">
+        Book this <span>→</span>
+      </div>
+    </a>
+
+    <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+       target="_blank" rel="noopener"
+       class="bg-ink p-8 md:p-10 no-underline text-paper hover:bg-[rgba(139,30,30,0.08)] transition-colors group">
+      <div class="flex justify-between items-start mb-5">
+        <div class="font-mono text-[11px] tracking-[0.2em] text-muted">03 · 1 hr</div>
+        <div class="font-display italic font-bold text-blood-glow leading-none" style="font-size: 32px;">$35</div>
+      </div>
+      <h3 class="font-display font-bold text-3xl leading-tight mb-3">Cut + Design</h3>
+      <p class="text-sm text-cream mb-6">Hairline art. Bring a reference or trust the freestyle.</p>
+      <div class="font-mono text-xs tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-4 transition-all">
+        Book this <span>→</span>
+      </div>
+    </a>
+
+    <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+       target="_blank" rel="noopener"
+       class="bg-ink p-8 md:p-10 no-underline text-paper hover:bg-[rgba(139,30,30,0.08)] transition-colors group">
+      <div class="flex justify-between items-start mb-5">
+        <div class="font-mono text-[11px] tracking-[0.2em] text-muted">04 · 30 min</div>
+        <div class="font-display italic font-bold text-blood-glow leading-none" style="font-size: 32px;">$15</div>
+      </div>
+      <h3 class="font-display font-bold text-3xl leading-tight mb-3">Line Up</h3>
+      <p class="text-sm text-cream mb-6">Quick clean-up between cuts. Edges crisp, lines sharp. Beards included.</p>
+      <div class="font-mono text-xs tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-4 transition-all">
+        Book this <span>→</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ===== INFO STRIP ===== -->
+<section class="border-t border-line px-8 md:px-12 py-16">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto">
+    <div>
+      <div class="eyebrow mb-3">Confirmation</div>
+      <p class="text-cream text-sm leading-relaxed">You'll get a text confirming your time, and a reminder the day before. Reschedule anytime through the link in your text.</p>
+    </div>
+    <div>
+      <div class="eyebrow mb-3">Cancellations</div>
+      <p class="text-cream text-sm leading-relaxed">Need to cancel? No problem — just give 2+ hours notice so the chair can go to someone else.</p>
+    </div>
+    <div>
+      <div class="eyebrow mb-3">Questions</div>
+      <p class="text-cream text-sm leading-relaxed">DM Tony on Instagram or stop by during open hours. <a href="contact.html" class="text-blood-glow underline">Visit info →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="book.html" class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
+<script src="js/main.js"></script>
+</body>
+</html>

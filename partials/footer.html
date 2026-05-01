@@ -1,0 +1,26 @@
+<!--
+  FOOTER PARTIAL — copy/paste before </body> on every page.
+-->
+
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="https://getsquire.com/booking/book/fade-central-albert/barber/tony-anchondo/services"
+         target="_blank" rel="noopener"
+         class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+         class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>
+  // Auto-update copyright year
+  document.querySelectorAll('[data-year]').forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
+</script>

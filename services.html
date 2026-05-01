@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Cuts by Tony · Tony Anchondo OKC</title>
+  <meta name="description" content="Full service menu: precision fades, beard sculpting, custom hair designs, and line-ups. Cutting at Fade Central in OKC. Booked online through Squire." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-8 py-4">
+  <a href="index.html" class="font-display font-black text-xl tracking-tight no-underline text-paper">
+    CUTS<span class="text-blood-glow"> · </span>BY TONY
+  </a>
+  <nav class="hidden md:flex gap-7">
+    <a href="index.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Home</a>
+    <a href="services.html" data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Services</a>
+    <a href="gallery.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Gallery</a>
+    <a href="about.html"    data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">The Barber</a>
+    <a href="contact.html"  data-nav-link class="font-mono text-xs tracking-[0.18em] uppercase text-paper hover:text-blood-glow no-underline">Visit</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="book.html" class="btn-small">Book Now</a>
+    <button data-nav-toggle aria-expanded="false" aria-label="Toggle navigation" class="md:hidden nav-toggle"><span class="bars"></span></button>
+  </div>
+</header>
+
+<div data-mobile-nav class="mobile-nav md:hidden">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">The Barber</a>
+  <a href="book.html">Book</a>
+  <a href="contact.html">Visit</a>
+</div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="px-6 md:px-12 pt-28 md:pt-32 pb-10 md:pb-16 border-b border-line">
+  <div class="eyebrow mb-6 fade-up">The Menu</div>
+  <h1 class="font-display font-black tracking-tight leading-[0.92] max-w-5xl fade-up delay-1"
+      style="font-size: clamp(40px, 9vw, 132px);">
+    Every cut. <span class="italic font-normal text-blood-glow">Every detail.</span>
+  </h1>
+  <p class="text-base md:text-lg text-cream max-w-xl mt-6 md:mt-8 fade-up delay-2">
+    No upsells, no gimmicks. Four services, each one delivered the way it should be.
+  </p>
+</section>
+
+<!-- ===== SERVICE CARD GRID ===== -->
+<section class="px-6 md:px-12 py-12 md:py-20">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+
+    <!-- Card 01 — Hair Cut -->
+    <a href="book.html" class="service-tile group">
+      <div class="service-tile-img"
+           style="background-image: url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?fm=jpg&q=80&w=900&auto=format&fit=crop');"></div>
+      <div class="service-tile-overlay"></div>
+      <div class="service-tile-content">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-cream/80">01 · 45 min</span>
+          <span class="font-display italic font-bold text-blood-glow leading-none text-3xl md:text-4xl">$30</span>
+        </div>
+        <h2 class="font-display font-bold text-3xl md:text-4xl leading-tight mb-3 tracking-tight">Hair Cut</h2>
+        <p class="text-sm text-cream/90 mb-5 max-w-xs leading-snug">Clean fade, scissor cut, edges lined sharp. Hot towel finish.</p>
+        <div class="font-mono text-[11px] tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-3 transition-all">
+          Book this <span>→</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Card 02 — Cut + Beard -->
+    <a href="book.html" class="service-tile group">
+      <div class="service-tile-img"
+           style="background-image: url('https://images.unsplash.com/photo-1517832606299-7ae9b720a186?fm=jpg&q=80&w=900&auto=format&fit=crop');"></div>
+      <div class="service-tile-overlay"></div>
+      <div class="service-tile-content">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-cream/80">02 · 1 hr</span>
+          <span class="font-display italic font-bold text-blood-glow leading-none text-3xl md:text-4xl">$40</span>
+        </div>
+        <h2 class="font-display font-bold text-3xl md:text-4xl leading-tight mb-3 tracking-tight">Cut + Beard</h2>
+        <p class="text-sm text-cream/90 mb-5 max-w-xs leading-snug">Fresh fade, sculpted beard, straight-razor lined. Walk in tired, walk out new.</p>
+        <div class="font-mono text-[11px] tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-3 transition-all">
+          Book this <span>→</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Card 03 — Cut + Design -->
+    <a href="book.html" class="service-tile group">
+      <div class="service-tile-img"
+           style="background-image: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?fm=jpg&q=80&w=900&auto=format&fit=crop');"></div>
+      <div class="service-tile-overlay"></div>
+      <div class="service-tile-content">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-cream/80">03 · 1 hr</span>
+          <span class="font-display italic font-bold text-blood-glow leading-none text-3xl md:text-4xl">$35</span>
+        </div>
+        <h2 class="font-display font-bold text-3xl md:text-4xl leading-tight mb-3 tracking-tight">Cut + Design</h2>
+        <p class="text-sm text-cream/90 mb-5 max-w-xs leading-snug">Hairline as canvas. Razor work, geometric patterns, custom designs.</p>
+        <div class="font-mono text-[11px] tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-3 transition-all">
+          Book this <span>→</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Card 04 — Line Up -->
+    <a href="book.html" class="service-tile group">
+      <div class="service-tile-img"
+           style="background-image: url('https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?fm=jpg&q=80&w=900&auto=format&fit=crop');"></div>
+      <div class="service-tile-overlay"></div>
+      <div class="service-tile-content">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-cream/80">04 · 30 min</span>
+          <span class="font-display italic font-bold text-blood-glow leading-none text-3xl md:text-4xl">$15</span>
+        </div>
+        <h2 class="font-display font-bold text-3xl md:text-4xl leading-tight mb-3 tracking-tight">Line Up</h2>
+        <p class="text-sm text-cream/90 mb-5 max-w-xs leading-snug">Quick clean-up between cuts. Edges crisp, lines sharp. Beards included.</p>
+        <div class="font-mono text-[11px] tracking-[0.2em] uppercase text-blood-glow flex items-center gap-2 group-hover:gap-3 transition-all">
+          Book this <span>→</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ===== POLICIES ===== -->
+<section class="border-t border-line px-8 md:px-12 py-20">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-12">
+    <div>
+      <div class="eyebrow mb-3">Cash & Card</div>
+      <p class="text-cream text-sm leading-relaxed">All major cards accepted. Cash always welcome. Tips appreciated but never expected.</p>
+    </div>
+    <div>
+      <div class="eyebrow mb-3">Late Policy</div>
+      <p class="text-cream text-sm leading-relaxed">More than 10 minutes late and the appointment may need to be rescheduled. Out of respect to the next chair.</p>
+    </div>
+    <div>
+      <div class="eyebrow mb-3">Walk-Ins</div>
+      <p class="text-cream text-sm leading-relaxed">Always welcome when the chair's open. Booking online guarantees your slot — and your time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA STRIP ===== -->
+<section class="border-t border-line px-8 md:px-12 py-24 text-center bg-gradient-to-b from-ink to-black">
+  <div class="eyebrow center mb-4">Ready when you are</div>
+  <h2 class="font-display font-black tracking-tight leading-[0.95] mb-10 max-w-3xl mx-auto"
+      style="font-size: clamp(40px, 6vw, 80px);">
+    Pick a service. <span class="italic font-normal text-cream">Pick a time.</span>
+  </h2>
+  <a href="book.html" class="btn-primary"><span>Book your appointment →</span></a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-line px-8 py-10">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-5
+              font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+    <div>© <span data-year>2026</span> Cuts by Tony · @ Fade Central, OKC</div>
+    <div class="flex gap-6">
+      <a href="book.html" class="text-muted hover:text-blood-glow no-underline">Book</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-muted hover:text-blood-glow no-underline">Instagram</a>
+      <a href="contact.html" class="text-muted hover:text-blood-glow no-underline">Contact</a>
+    </div>
+    <div>1937 Linwood · OKC, OK 73149</div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
+<script src="js/main.js"></script>
+</body>
+</html>
